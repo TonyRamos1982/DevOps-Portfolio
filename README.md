@@ -27,7 +27,7 @@ Create K8s manifests for Deployments and Services for all microservices of an on
 * [View Project →](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices)
 
 ### [Create Kubernetes AWS EKS Cluster with a Node Group & Fargate Profile ](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices) 
-Configure necessary IAM Roles, then create VPC with Cloudformation Template for Worker Node. Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and attach to EKS cluster. Configure Auto-Scaling of worker nodes. Deploy a sample application to EKS cluster. Create Fargate Profile. Deploy an example application to EKS cluster using Fargate profile
+Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and attach to EKS cluster. Create Fargate profile and deploy sample application. 
 * **Technologies:** Kubernetes · AWS-EKS · AWS-Fargate
 * [View Project →](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices)
   
