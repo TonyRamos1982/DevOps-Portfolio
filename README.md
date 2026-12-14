@@ -1,4 +1,4 @@
-# DevOps Portfolio – Tony Ramos
+# ♾️ DevOps Portfolio – Tony Ramos
 ##Here is a collection of my projects in my DevOps engineer training focused on building and automating cloud infrastructure, CI/CD pipelines and containerized environments.
 
 ## 🛠 Core Skills
