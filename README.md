@@ -29,7 +29,7 @@ Create K8s manifests for Deployments and Services for all microservices of an on
 ### [Create Kubernetes AWS EKS Cluster with a Node Group & Fargate Profile ](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices) 
 Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and attach to EKS cluster. Create Fargate profile and deploy sample application. 
 * **Technologies:** Kubernetes · AWS-EKS · AWS-Fargate
-* [View Project →](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices)
+* [View Project →](https://github.com/TonyRamos1982/Create-Kubernetes-AWS-EKS-Cluster-with-a-Node-Group-Fargate-Profile)
   
   
 ### [End-to-End CI/CD Pipeline with AWS EC2](https://github.com/TonyRamos1982/CD_Deploy_Application_Jenkins_Pipeline_EC2_Instance_-automatically_with_docker-) (Nearly Completed)
