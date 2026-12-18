@@ -18,7 +18,7 @@
 ### [Linode-Kubernetes-Cluster-with-MongoDB-stateful-set](https://github.com/TonyRamos1982/Linode-Kubernetes-cluster-with-MongoDB-stateful-set-) 
 Install a stateful service (MongoDB) on Kubernetes using Helm
 * **Technologies:** Kubernetes · Helm · MongoDB · Mongo-Express · Linux · LKE
-* [View Project →](https://github.com/TonyRamos1982/Linode-Kubernetes-cluster-with-MongoDB-stateful-set-)
+* [View Project →](https://github.com/TonyRamos1982/Linode-Kubernetes-cluster-with-MongoDB-stateful-set-)}
 
 
 ### [Deploy Microservice App in LKE cluster w/ Production and Security Best Practices](https://github.com/TonyRamos1982/Deploy-Microservices-app-in-KLE-cluster-w-Production-Security-Best-Practices) 
@@ -30,6 +30,11 @@ Create K8s manifests for Deployments and Services for all microservices of an on
 Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and attach to EKS cluster. Create Fargate profile and deploy sample application. 
 * **Technologies:** Kubernetes · AWS-EKS · AWS-Fargate
 * [View Project →](https://github.com/TonyRamos1982/Create-Kubernetes-AWS-EKS-Cluster-with-a-Node-Group-Fargate-Profile)
+
+### [Deploy from Jenkins Pipeline to EKS cluster](https://github.com/TonyRamos1982/CD_Deploy_Application_Jenkins_Pipeline_EC2_Instance_-automatically_with_docker-) 
+Built a complete CI/CD workflow using Jenkins, Docker, and Kubernetes, deploying a containerized application to AWS EKS.
+* **Technologies:** Kubernetes · Jenkins · Docker · AWS EKS · Linux
+* [View Project →]((https://github.com/TonyRamos1982/CD_Deploy_Application_Jenkins_Pipeline_EC2_Instance_-automatically_with_docker-))
   
   
 ### [End-to-End CI/CD Pipeline with AWS EC2](https://github.com/TonyRamos1982/CD_Deploy_Application_Jenkins_Pipeline_EC2_Instance_-automatically_with_docker-) (Nearly Completed)
